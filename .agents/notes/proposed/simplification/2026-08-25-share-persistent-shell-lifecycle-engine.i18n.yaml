@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/simplification/2026-08-25-share-persistent-shell-lifecycle-engine.md
+2026-08-25-share-persistent-shell-lifecycle-engine.md: 9ee1acab6b75f4ac1cfdc77a61960ddc6b8c1400
+2026-08-25-share-persistent-shell-lifecycle-engine.zh.md: fdcb9f3289429eb8e89e659e8b82fa9c9c515fa9

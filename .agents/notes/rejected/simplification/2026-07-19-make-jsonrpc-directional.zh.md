@@ -1,6 +1,6 @@
 # Agent Note: 让 JSON-RPC 完成结果与传输方向单一化
 
-Status: proposed
+Status: rejected — Codex app-server 使用全部传输方向，提示词完成由入队回执与 agent 状态共同拥有
 
 [English](2026-07-19-make-jsonrpc-directional.md) | 中文
 

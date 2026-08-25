@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/simplification/2026-08-25-remove-superseded-client-conversation-projections.md
+2026-08-25-remove-superseded-client-conversation-projections.md: a2cb262f02cd87ac23b0f656ed0bdf55a1404e78
+2026-08-25-remove-superseded-client-conversation-projections.zh.md: 187d13ac2fc4e146e493667f5bb0054bb2b640e0

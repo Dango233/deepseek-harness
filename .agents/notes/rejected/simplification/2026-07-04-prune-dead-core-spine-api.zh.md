@@ -1,6 +1,6 @@
 # Agent Note: 裁剪无用的公开与结果接口
 
-Status: proposed
+Status: rejected — 多数条目已分别落地，后续新增消费者也使剩余的协同清单失效
 
 [English](2026-07-04-prune-dead-core-spine-api.md) | 中文
 

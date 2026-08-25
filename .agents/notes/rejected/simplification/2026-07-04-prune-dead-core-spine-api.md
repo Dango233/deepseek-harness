@@ -1,6 +1,6 @@
 # Agent Note: Prune dead public API and result fields
 
-Status: proposed
+Status: rejected — most rows landed independently, while later consumers made the remaining coordinated inventory stale
 
 English | [中文](2026-07-04-prune-dead-core-spine-api.zh.md)
 

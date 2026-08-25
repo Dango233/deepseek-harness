@@ -1,6 +1,6 @@
 # Agent Note: Make JSON-RPC completion and transport directional
 
-Status: proposed
+Status: rejected — Codex app-server uses all transport directions, and prompt completion is owned by enqueue receipts plus agent status
 
 English | [中文](2026-07-19-make-jsonrpc-directional.zh.md)
 
